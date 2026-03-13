@@ -1,0 +1,15 @@
+{
+  "manifest_version": 3,
+  "name": "Local Prompt Enhancer",
+  "version": "2.0",
+  "description": "Instantly enhances prompts locally using smart templates. 100% Offline.",
+  "content_scripts": [
+    {
+      "matches": ["<all_urls>"],
+      "js": ["content.js"]
+    }
+  ],
+  "action": {
+    "default_popup": "popup.html"
+  }
+}
